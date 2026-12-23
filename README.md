@@ -30,20 +30,6 @@ Space pauses, R restarts, S saves a screenshot, Esc quits. Each folder's README.
 
 Python · NumPy · Pillow · pygame-ce
 
-## Links
-
-- Instagram: [@heidi.ascii](https://www.instagram.com/heidi.ascii)
-
 ---
 
-## License
-
-You are welcome to run and read this code for your own personal, non-commercial enjoyment,
-and to learn from it for your own ASCII art. Please credit "by heidi.ascii" with a link to
-[instagram.com/heidi.ascii](https://www.instagram.com/heidi.ascii) whenever you show or share it.
-Please don't sell it or use it commercially without written permission, don't re-upload the code
-or post the artwork as your own, and don't feed it to any AI (no training, and no pasting it into
-AI tools to copy, rewrite or imitate it).
-Full terms in [LICENSE.txt](LICENSE.txt).
-
-© 2026 heidi.ascii. The images and videos in this repository may not be reused without permission.
+ 2026 heidi.ascii. The images and videos in this repository may not be reused without permission.
