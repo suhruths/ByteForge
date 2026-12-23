@@ -1,0 +1,44 @@
+heidi.ascii — License for code, art and videos
+Copyright (c) 2026 heidi.ascii (instagram.com/heidi.ascii). All rights reserved
+except as allowed below.
+
+This license covers everything in this folder and its sub-folders: source code,
+HTML/JS wallpapers, painted art, sounds, videos and images ("the Work").
+
+YOU MAY
+  - Download, view, run and use the Work for your own personal, non-commercial
+    enjoyment (for example, as your own desktop wallpaper).
+  - Share a link to where you got it.
+  - Learn from it by reading it yourself.
+
+ONLY IF YOU CREDIT
+  Any time you show, share, repost or build on the Work (for example a modified
+  version or a video that uses it), you must credit:
+      "by heidi.ascii" with a link to https://www.instagram.com/heidi.ascii
+  in a place people can easily see (caption, description or on screen).
+  Do not suggest heidi.ascii endorses you or your version.
+
+YOU MAY NOT
+  1. No commercial use. Do not sell the Work or any version of it, put it behind
+     your own paywall, use it in paid products, ads, client work or monetized
+     content, or bundle it in anything sold, without written permission from
+     heidi.ascii.
+  2. No AI use. Do not feed, upload, paste or give the Work, or any part of it,
+     to any artificial intelligence or machine learning system. This includes:
+       - training, fine-tuning or evaluating AI models;
+       - adding it to datasets, scrapes or corpora;
+       - pasting it into AI chatbots, code assistants or image/video generators
+         to copy, rewrite, "remix", convert or imitate it;
+       - using it to make AI-generated work "in the style of" heidi.ascii.
+     Automated crawlers and scrapers collecting data for AI must not access or
+     keep the Work.
+  3. Do not remove or change this license or the credit notices in the files.
+  4. Do not re-upload the Work as your own, or claim you made it.
+
+Anyone who breaks these terms loses all permission to use the Work.
+
+For permission beyond this license (commercial use, collaborations), contact
+heidi.ascii on Instagram: https://www.instagram.com/heidi.ascii
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. heidi.ascii IS NOT
+LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.

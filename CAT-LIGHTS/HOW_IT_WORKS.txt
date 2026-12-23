@@ -1,0 +1,45 @@
+HOW IT WORKS - Cat Lights
+heidi.ascii · instagram.com/heidi.ascii
+
+The whole artwork is one Python file. Nothing is loaded from outside: every shape is painted
+by the code itself. It works in six steps.
+
+1. Painting
+   The room (wall, window onto a snowy town, tree, presents, rug) and the kitten are painted
+   with NumPy and Pillow into soft, shaded layers. Fur is thousands of short strokes that follow
+   the shape; round parts get a soft "dome" shading so they look solid.
+   Each moving part of the kitten - body, head, ears, eyes, paw, tail - is its own layer,
+   so it can turn, blink and move on its own.
+
+2. Light
+   In the beginning the room is dark and exists only where the bulbs light it.
+   The string of lights wrapped around the kitten switches on bulb by bulb, then the tree
+   lights cascade down from the star and a ring of light rolls out over the room.
+   Each light adds a warm pool of brightness to a light map, and the light map decides how
+   bright every part of the picture is.
+
+3. From layers to letters
+   The picture is a grid of character cells. For each cell:
+   - the colour under it is averaged,
+   - its brightness picks a character from the ramp   . , : ; - = + * # % @   (dim to bright),
+   - outlines become  | / - \  following the edge,
+   - the character is drawn in that cell's colour.
+   Bulbs, snow, sparkles and hearts are separate characters that float freely on top.
+
+4. The kitten comes alive
+   She wakes up, her ears lift, her eyes follow a bauble swinging from the tree, she bats it
+   with her paw, meows, tilts her head and slowly blinks. Every movement is eased, with a
+   little overshoot, so it feels soft and springy.
+
+5. The greeting
+   "Merry Christmas" is cut from a script font into small cells and written in from left
+   to right, the fresh strokes flashing white for a moment.
+
+6. The window
+   The scene is painted once, then worker processes draw every frame in the background.
+   The window plays them at 30 frames a second and keeps them, so it loops smoothly.
+
+Things you can try (for yourself)
+   T_TRACE, BULBS_ON, T_STAR ...   when each moment happens
+   SECONDS                         how long one run lasts
+   BLOOM                           how much the bright characters glow

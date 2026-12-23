@@ -1,0 +1,53 @@
+HOW IT WORKS - Fireside Magic
+heidi.ascii · instagram.com/heidi.ascii
+
+The whole artwork is one Python file. It works in six steps.
+
+1. Painting the room
+   The walls, the floor, the rug, the window with its curtains and the sleeping cat are
+   painted once as flat shapes (rectangles, ellipses, polygons) on one layer.
+   Every object that appears later - fireplace, mantel, garland, stockings, wreath,
+   candles, tree, presents - is painted on its own transparent layer, so it can move.
+
+2. Light
+   For every character cell the program adds up the light falling on it:
+   cool moonlight from the window, warm firelight once the fire catches (it flickers),
+   the glow of the travelling spark, and the tree's lights once they are on.
+   Brighter light picks a "heavier" character and a brighter colour.
+
+3. From shapes to letters
+   The picture is a grid of 6 x 10 pixel cells. For each cell:
+   - the colour under it is averaged,
+   - its brightness picks a character from the ramp   . : - = + * # % @   (dim to bright),
+   - the character is drawn in that cell's colour.
+   Lights, sparks, snowflakes and embers are separate characters that float freely
+   on top of the grid.
+
+4. The spark and the magic
+   The spark follows a smooth curve through a list of points, timed so it reaches
+   each object just as that object appears. An object forms in a sweep (upward,
+   downward, sideways or round in a circle): each cell first flickers through random
+   glowing symbols, then settles into its real character. Little motes spiral in,
+   and a ring of stars bursts when it is finished.
+
+5. Motion
+   Each object has its own entrance: the fireplace rises out of the floor, stockings
+   drop and swing until they settle, the wreath spins in, the tree shoots up and
+   wobbles, presents fall and bounce with a squash. Easing curves that overshoot
+   a little make the movement feel springy.
+
+6. Fire, snow and the greeting
+   - The fire is made from smooth noise flowing upward, shaped like a flame.
+   - Snow falls past the window, and a tiny sleigh crosses the moon.
+   - "Merry Christmas" is written in a script font, cut into letters that jump in
+     one after another, then filled with small characters.
+
+The window
+   Worker processes draw the frames in the background; the window plays them at
+   30 frames a second and keeps them, so the animation loops smoothly.
+
+Things you can try (for yourself)
+   PATH      where the spark flies and when
+   BULBS     the colours of the lights
+   SECONDS   how long one run lasts
+   flicker() how much the fire flickers

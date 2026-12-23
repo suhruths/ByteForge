@@ -1,0 +1,55 @@
+HOW IT WORKS - Christmas Carousel
+heidi.ascii · instagram.com/heidi.ascii
+
+The whole artwork is one Python file that reads one picture (carousel.png). It works in six steps.
+
+1. From picture to letters
+   The picture is cut into a grid of 6 x 10 pixel cells. For each cell:
+   - the colour under it is averaged,
+   - its brightness picks a character from the ramp   . , : ; - = + * # % @   (dim to bright),
+   - the character is drawn in the picture's own colour, brightened and made a little richer.
+   The darkest cells stay empty. Those black gaps, plus thin dark seams along strong outlines,
+   are what keep the carousel, roofs, trees and people apart.
+
+2. The carousel stands out
+   Around the carousel the colours get richer and brighter and the characters a step heavier,
+   and it slowly "breathes" with a warm glow. The rest of the square loses only a little colour.
+
+3. Finding the lights
+   A cell counts as a light when it is bright, warm in colour and brighter than the cells around it.
+   Every light twinkles: it pulses and swaps between bright characters ( * + o @ % ).
+   Warm light spills a little into the cells around each one.
+
+4. The camera
+   It opens close on the carousel, so the characters are big enough to read, then pulls back in
+   one slow eased move until the whole square is in view. The characters are drawn at a whole
+   multiple of their size and then scaled down, so they stay sharp at every distance.
+
+5. Night, then the lights come on
+   At the start the square is a cold blue night and every lamp is a faint dot. Each light switches
+   on a moment after the camera brings it into view: a white flash, a little burst of sparkles,
+   and the area around it warms from blue to its real colours.
+
+6. Fireworks, snow, the greeting
+   - The sky is found by spreading out from the top edge over smoothly coloured cells; it stops at
+     roofs, the clock tower and the trees. Fireworks are drawn on their own layer and only show
+     where the sky is, so they open behind the buildings.
+     There are five kinds: peony, willow, ring, chrysanthemum (crackling glitter) and a double burst.
+     Each rocket climbs with a wiggle, bursts white-hot, then its stars trail, change colour,
+     fall and fade.
+   - Two layers of snow drift down: small slow dots far away, bigger faster flakes close up.
+   - "Merry Christmas" is written on left to right in a script font, filled with small characters,
+     with a gold spark at the pen and a soft shadow so it reads over the snow.
+   - Mist drifts low across the square.
+
+The window
+   Worker processes draw the frames in the background; the window plays them at
+   30 frames a second and keeps them, so the animation loops smoothly.
+
+Things you can try (for yourself)
+   CW, CH        the size of one character cell (smaller = more detail)
+   RAMP          the characters, from dim to bright
+   CAMERA        when the pull back starts and ends, and how close it opens
+   FIREWORKS     how many rockets
+   MOOD          how cool the shadows and how warm the light spill
+   carousel.png  try your own picture (a night scene with lights works best)
