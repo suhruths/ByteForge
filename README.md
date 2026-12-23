@@ -1,6 +1,6 @@
-# heidi.ascii · ASCII Art in Python
+# ByteForge · ASCII Art in Python
 
-Animated artworks drawn only with text characters, each one a single Python file
+A collection of animated ASCII artworks by heidi.ascii, each one a single Python file
 that plays live in a window.
 
 Every folder is one work: the code, a short guide to running it, notes on how it is made,
@@ -10,7 +10,6 @@ and a few stills.
 
 | | Work | Year | Code |
 |---|---|---|---|
-| ![](BOX-KITTEN/images/02_peek.png) | [BOX KITTEN](BOX-KITTEN/) | 2026 | free, in this repository |
 | ![](CAT-LIGHTS/images/03_merry_christmas.png) | [CAT LIGHTS](CAT-LIGHTS/) | 2026 | free, in this repository |
 | ![](CHRISTMAS-CAROUSEL/images/03_merry_christmas.png) | [CHRISTMAS CAROUSEL](CHRISTMAS-CAROUSEL/) | 2026 | free, in this repository |
 | ![](FIRESIDE-MAGIC/images/03_merry_christmas.png) | [FIRESIDE MAGIC](FIRESIDE-MAGIC/) | 2026 | free, in this repository |
