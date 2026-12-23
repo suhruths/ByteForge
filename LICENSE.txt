@@ -1,6 +1,4 @@
-heidi.ascii — License for code, art and videos
-Copyright (c) 2026 heidi.ascii (instagram.com/heidi.ascii). All rights reserved
-except as allowed below.
+ByteForge— License for code, art and videos
 
 This license covers everything in this folder and its sub-folders: source code,
 HTML/JS wallpapers, painted art, sounds, videos and images ("the Work").
@@ -13,8 +11,6 @@ YOU MAY
 
 ONLY IF YOU CREDIT
   Any time you show, share, repost or build on the Work (for example a modified
-  version or a video that uses it), you must credit:
-      "by heidi.ascii" with a link to https://www.instagram.com/heidi.ascii
   in a place people can easily see (caption, description or on screen).
   Do not suggest heidi.ascii endorses you or your version.
 
@@ -37,9 +33,8 @@ YOU MAY NOT
 
 Anyone who breaks these terms loses all permission to use the Work.
 
-For permission beyond this license (commercial use, collaborations), contact
-heidi.ascii on Instagram: https://www.instagram.com/heidi.ascii
+For permission beyond this license (commercial use, collaborations)
 
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. heidi.ascii IS NOT
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. ByteForge IS NOT
 LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.
 
