@@ -32,4 +32,4 @@ Python · NumPy · Pillow · pygame-ce
 
 ---
 
- 2026 heidi.ascii. The images and videos in this repository may not be reused without permission.
+ 2026 ByteForge. The images and videos in this repository may not be reused without permission.
